@@ -1,0 +1,76 @@
+.header {
+  height: 64px;
+  background: linear-gradient(90deg, #020617, #0b1220);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  user-select: none;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+}
+
+/* ЛОГО ЗОНА */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6c7cff, #3b4bff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 0 15px rgba(108,124,255,0.3);
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.beta {
+  background: rgba(108,124,255,0.2);
+  color: #a8b2ff;
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 6px;
+}
+
+/* НАВІГАЦІЯ */
+.header-nav {
+  display: flex;
+  gap: 12px;
+}
+
+.header-nav button {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: #cbd5f5;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 10px;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-nav button:hover {
+  background: rgba(108,124,255,0.15);
+  color: white;
+  transform: translateY(-1px);
+}
+
+.header-nav button:active {
+  transform: scale(0.96);
+}

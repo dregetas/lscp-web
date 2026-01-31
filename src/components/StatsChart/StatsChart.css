@@ -1,0 +1,26 @@
+.chart-card {
+  background: #020617;
+  border-radius: 16px;
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.chart-card h3 {
+  color: white;
+  margin-bottom: 8px;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.ram {
+  color: #6c7cff;
+}
+
+.cpu {
+  color: #22c55e;
+}

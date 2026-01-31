@@ -1,0 +1,96 @@
+.server-page {
+  color: var(--text-main);
+}
+
+.server-page h2 {
+  margin-bottom: 12px;
+}
+
+/* ==== КАРТКИ ДАШБОРДУ ==== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+/* ==== КНОПКИ КЕРУВАННЯ ==== */
+.server-controls {
+  margin: 16px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.1s ease, opacity 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.start {
+  background: #22c55e;
+  color: white;
+}
+
+.stop {
+  background: #ef4444;
+  color: white;
+}
+
+.restart {
+  background: #6c7cff;
+  color: white;
+}
+
+.disabled {
+  background: #1a2028;
+  color: #9aa1ad;
+  cursor: not-allowed;
+}
+
+/* ==== СТАТУСИ ==== */
+.status-online { color: #22c55e; }
+.status-offline { color: #ef4444; }
+.status-starting,
+.status-stopping { color: #facc15; }
+
+/* ==== ГРАВЦІ ==== */
+.players-title {
+  margin: 12px 0;
+}
+
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.player-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}

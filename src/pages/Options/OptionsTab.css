@@ -1,0 +1,139 @@
+/* ============== БАЗА СТОРІНКИ ============== */
+
+* {
+  box-sizing: border-box; /* <-- КЛЮЧОВЕ ВИПРАВЛЕННЯ */
+}
+
+.options-tab {
+  padding: 40px;
+  color: #f8fafc;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #020617;
+  min-height: 100vh;
+}
+
+/* Заголовок сторінки */
+.options-tab h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #f8fafc;
+}
+
+/* ============== КАРТКА З НАЛАШТУВАННЯМИ ============== */
+
+.options-section {
+  background: #0b1220;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  max-width: 100%;       /* <-- щоб нічого не виходило за межі */
+  overflow: hidden;      /* <-- страховка від переповнення */
+}
+
+/* Маленький заголовок секції */
+.options-section-title {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ============== ПОЛЯ ВВОДУ ============== */
+
+.options-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 22px;
+  width: 100%; /* <-- важливо */
+}
+
+/* Лейбли */
+.options-tab label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #94a3b8;
+}
+
+/* Усі інпути + селекти */
+.options-tab input,
+.options-tab select {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #0b1220;
+  border: 1px solid rgba(255,255,255,0.18);
+  color: #f8fafc;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: all 0.15s ease;
+}
+
+/* Ховер */
+.options-tab input:hover,
+.options-tab select:hover {
+  border-color: rgba(255,255,255,0.25);
+}
+
+/* Фокус */
+.options-tab input:focus,
+.options-tab select:focus {
+  outline: none;
+  border-color: #22c55e;
+  box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.3);
+}
+
+/* ============== SELECT (ВИПАДАЮЧИЙ СПИСОК) ============== */
+
+.options-tab select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: #0b1220;
+  cursor: pointer;
+}
+
+/* ============== КНОПКА ЗБЕРЕЖЕННЯ ============== */
+
+.options-tab button {
+  margin-top: 28px;
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.05s ease, box-shadow 0.15s ease;
+  box-shadow: 0 6px 18px rgba(22, 163, 74, 0.35);
+}
+
+.options-tab button:hover {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  box-shadow: 0 8px 22px rgba(22, 163, 74, 0.45);
+}
+
+.options-tab button:active {
+  transform: scale(0.99);
+}
+
+/* ============== МОБІЛКА ============== */
+
+@media (max-width: 768px) {
+  .options-tab {
+    padding: 24px 16px;
+  }
+
+  .options-section {
+    padding: 18px;
+  }
+}

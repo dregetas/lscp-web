@@ -1,0 +1,85 @@
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #020617, #080f1a);
+  border-right: 1px solid rgba(255,255,255,0.08);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  backdrop-filter: blur(10px);
+}
+
+.sidebar-top h3 {
+  color: #a8b2ff;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* МЕНЮ */
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-btn {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #cbd5f5;
+  padding: 10px 12px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.sidebar-btn .icon {
+  font-size: 16px;
+}
+
+/* АКТИВНА ВКЛАДКА */
+.sidebar-btn.active {
+  background: linear-gradient(135deg, #6c7cff, #3b4bff);
+  color: white;
+  border: none;
+  box-shadow: 0 0 15px rgba(108,124,255,0.25);
+}
+
+/* ХОВЕР */
+.sidebar-btn:hover:not(.active) {
+  background: rgba(108,124,255,0.12);
+}
+
+/* ФУТЕР ПРОФІЛЮ */
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile img {
+  width: 36px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.profile p {
+  color: white;
+  margin: 0;
+  font-size: 14px;
+}
+
+.profile span {
+  color: #a8b2ff;
+  font-size: 12px;
+}
