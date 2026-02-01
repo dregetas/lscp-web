@@ -27,13 +27,13 @@ const Header = ({ onOpenSettings, onOpenAbout }) => {
           <IoMdInformationCircleOutline />
         </button>
 
-        <button title="Profile">
+        {/* <button title="Profile">
           <MdOutlineAccountCircle />
-        </button>
+        </button> */}
 
-        <button title="Exit">
+        {/* <button title="Exit">
           <MdOutlineExitToApp />
-        </button>
+        </button> */}
       </nav>
     </header>
   );

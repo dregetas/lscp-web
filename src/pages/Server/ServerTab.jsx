@@ -21,22 +21,21 @@ export default function ServerTab() {
 
   return (
     <div className="server-page">
-      <h2>Server Dashboard</h2>
+      {/* ==== HEADER ==== */}
+      <div className="server-header">
+        <h2>Server Dashboard</h2>
 
+        <div className={`status status-${status}`}>
+          <span className="status-dot" />
+          {status}
+        </div>
+      </div>
+
+      {/* ==== METRICS ==== */}
       <div className="cards">
         <div className="card">
           <h3>Players</h3>
           <p>{players.length} / 20</p>
-        </div>
-
-        <div className="card">
-          <h3>Status</h3>
-          <p className={`status-${status}`}>
-            {status === "online" && "Online ✅"}
-            {status === "offline" && "Offline ⛔"}
-            {status === "starting" && "Starting ⏳"}
-            {status === "stopping" && "Stopping ⏳"}
-          </p>
         </div>
 
         <div className="card">
@@ -50,8 +49,8 @@ export default function ServerTab() {
         </div>
       </div>
 
-      {/* Кнопки керування сервером */}
-      <div className="server-controls">
+      {/* ==== CONTROLS ==== */}
+      <div className={`server-controls ${status === "offline" ? "offline" : ""}`}>
         {status === "offline" && (
           <button className="btn start" onClick={startServer}>
             Start Server
@@ -63,7 +62,6 @@ export default function ServerTab() {
             <button className="btn stop" onClick={stopServer}>
               Stop Server
             </button>
-
             <button className="btn restart" onClick={restartServer}>
               Restart
             </button>
@@ -77,6 +75,7 @@ export default function ServerTab() {
         )}
       </div>
 
+      {/* ==== PLAYERS ==== */}
       <h3 className="players-title">Online Players</h3>
 
       <motion.div
@@ -84,20 +83,28 @@ export default function ServerTab() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
       >
-        {players.map((p) => (
-          <motion.div
-            key={p.uuid}
-            className="player-card"
-            whileHover={{ scale: 1.03 }}
-          >
-            <img
-              src={`https://mc-heads.net/avatar/${p.uuid}/64`}
-              alt={p.name}
-            />
-            <span>{p.name}</span>
-          </motion.div>
-        ))}
+        {players.length === 0 ? (
+        <div className="players-empty">
+          {status === "offline"
+            ? "Server is offline"
+            : "No players online"}
+        </div>
+      ) : (
+    players.map((p) => (
+      <motion.div
+        key={p.uuid}
+        className="player-card"
+        whileHover={{ scale: 1.03 }}
+      >
+        <img
+          src={`https://mc-heads.net/avatar/${p.uuid}/64`}
+          alt={p.name}
+        />
+        <span>{p.name}</span>
       </motion.div>
+    ))
+  )}
+    </motion.div>
     </div>
   );
 }
